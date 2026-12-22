@@ -1,0 +1,23 @@
+Sample run (illustrative):
+
+=== EDBytes Unit Converter ===
+1. Celsius to Fahrenheit
+2. Kilometers to Miles
+3. Kilograms to Pounds
+Q. Quit
+
+Select an option (1-3 or Q): 1
+Enter value in Celsius: 100
+Converted value: 212.00 F
+
+Select an option (1-3 or Q): 2
+Enter value in Kilometers: 5
+Converted value: 3.11 miles
+
+Select an option (1-3 or Q): Q
+Thank you for using the Unit Converter.
+
+Failure-case examples:
+- Blank value: Input error: Input cannot be blank. Please enter a number.
+- Text value abc: Input error: Invalid number. Please enter a numeric value, such as 25 or 3.5.
+- Unknown menu choice: Invalid menu choice. Please select 1, 2, 3, or Q.
